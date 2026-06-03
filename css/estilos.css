@@ -1,0 +1,29 @@
+@font-face{
+    font-family: fuente_pizza;
+    src: url(../font/pizza.ttf) format('truetype');
+}
+
+/*https://es.fonts2u.com/*/
+@font-face{
+    font-family: fuente_pigeon;
+    src: url(../font/Pigeon/PigeonBold_PERSONAL.ttf) format('truetype');
+}
+
+.fleur-de-leah-regular{
+    font-family: "Fleur De Leah", cursive;
+    font-weight: 400; /*La propiedad font-weight de CSS especifica el peso o grueso de la letra.*/
+    font-size:32px;
+    font-style: normal;
+}
+
+#apartado_1{
+    font-family:fuente_pizza;
+    font-size:38px;
+    color: blue;
+}
+
+.pigeon{
+    font-family:fuente_pigeon;
+    text-align: center;
+    color: #00ff15;
+}

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 22 - Propiedades CSS</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 700px;
+            margin: 40px auto; /* Ejemplo de margin */
+            padding: 20px;     /* Ejemplo de padding */
+        }
+
+        h1 {
+            border-top: 4px solid #ff6347; /* Ejemplo de border-top */
+            padding-top: 10px;
+        }
+
+        h2 {
+            border-bottom: 2px dashed #00F; /* Ejemplo de border-bottom */
+            padding-bottom: 5px;
+        }
+
+        p {
+            text-indent: 30px; /* Ejemplo de text-indent */
+            line-height: 1.6;
+        }
+
+        img {
+            vertical-align: middle; /* Ejemplo de vertical-align */
+            width: 30px;
+        }
+
+        .silueta {
+            font-size: 2rem;
+            -webkit-text-stroke: 1.5px #000; /* Ejemplo de text-stroke */
+            color: #FFFF00; 
+        }
+
+        .no-romper {
+            text-wrap: nowrap; /* Ejemplo de text-wrap */
+            background-color: #eee;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Investigación de Propiedades</h1>
+    
+    <h2>Ejemplos Prácticos Aplicados</h2>
+    
+    <p>
+        <img src="https://via.placeholder.com/30" alt="icono"> Este párrafo demuestra el uso de la sangría en la primera línea y la alineación vertical del ícono que está a su izquierda.
+    </p>
+
+    <div class="silueta">Texto con Contorno</div>
+
+    <p>
+        Este es un texto largo que contiene una frase que <span class="no-romper">NO SE DEBE ROMPER EN NINGÚN MOMENTO</span> pase lo que pase.
+    </p>
+
+</body>
+</html>

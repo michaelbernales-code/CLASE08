@@ -1,0 +1,18 @@
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,100;0,400;0,700;1,100;1,400;1,700&display=swap');
+
+body {
+    background-color: #eeeeee;
+    margin: 20px;
+}
+
+.barlow-condensed-thin {
+    font-family: "Barlow Condensed", sans-serif;
+    font-weight: 100;
+    font-style: normal;
+}
+
+.resaltado {
+    color: #000000;
+    background-color: #ffff00;
+    font-style: italic;
+}

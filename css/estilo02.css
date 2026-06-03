@@ -1,0 +1,32 @@
+@font-face {
+    font-family: 'fuente_Bungee';
+    src: url('../font/Bungee_Inline/BungeeInline-Regular.ttf') format('truetype');
+}
+
+div {
+    width: 400px;
+    height: 500px;
+    margin: 0 auto; /* Centra el contenedor horizontalmente */
+    background-color: #bbbbbb;
+}
+
+.margenes {
+    padding: 10px;
+}
+
+.cabecera {
+    font-family: 'fuente_Bungee', sans-serif;
+    text-align: center;
+    color: aliceblue;
+    background-color: black;
+    margin: 0;
+}
+
+#parrafo {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 30px;
+    text-align: center;
+    color: #0000ff;
+    background-color: #bbbbbb;
+    margin: 0;
+}
